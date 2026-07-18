@@ -1,0 +1,4 @@
+risk_tier,n,n_cvd_positive,observed_prevalence_pct
+Low,673,9,1.34
+Medium,345,39,11.3
+High,154,56,36.36

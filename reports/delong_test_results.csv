@@ -1,0 +1,2 @@
+auc_a,auc_b,auc_difference,z_statistic,p_value,comparison
+0.8597531331028522,0.792539974070873,0.06721315903197922,3.8584112137254576,0.00011412651235054305,xgboost_baseline_vs_Framingham
